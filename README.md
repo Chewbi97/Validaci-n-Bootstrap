@@ -10,11 +10,11 @@ Este es un proyeto basico que implementa un sistema de inicio de sesión (LOGIN)
 3. **Registro:** Una opcion para crear usuario que desplega un formulario para llenar y crear el usuario nuevo.
 4. **Recuperación de contraseña:** Un menu simple que permita la recuperación de contraseña con una verificación simple de identidad.
 5. **Tecnologías usadas:** 
-6. *HTML*
-7. *CSS*
-8. *JAVASRIPT*
-9. *SWEETALERT*
-10. *BOOTSTRAP*
+- *HTML*
+- *CSS*
+- *JAVASRIPT*
+- *SWEETALERT*
+- *BOOTSTRAP*
 
 ##➡️ Rutas de Acceso
 
