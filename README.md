@@ -5,18 +5,18 @@ Este es un proyeto basico que implementa un sistema de inicio de sesión (LOGIN)
 
 ## Descripción
 
-🚩 **Login:** Permite el inicio de sesión
-🚩 **Validaciones:** Alertas en caso de dejar campos vacios y  alerta de SweetAlert en caso de credeciales incorrectas o un mensaje de bienvenida al acceder al sitio.
-🚩 **Registro:** Una opcion para crear usuario que desplega un formulario para llenar y crear el usuario nuevo.
-🚩 **Recuperación de contraseña:** Un menu simple que permita la recuperación de contraseña con una verificación simple de identidad.
-🚩 **Tecnologías usadas:** 
--*HTML*
--*CSS*
--*JAVASRIPT*
--*SWEETALERT*
--*BOOTSTRAP*
+1. **Login:** Permite el inicio de sesión
+2. **Validaciones:** Alertas en caso de dejar campos vacios y  alerta de SweetAlert en caso de credeciales incorrectas o un mensaje de bienvenida al acceder al sitio.
+3. **Registro:** Una opcion para crear usuario que desplega un formulario para llenar y crear el usuario nuevo.
+4. **Recuperación de contraseña:** Un menu simple que permita la recuperación de contraseña con una verificación simple de identidad.
+5. **Tecnologías usadas:** 
+6. *HTML*
+7. *CSS*
+8. *JAVASRIPT*
+9. *SWEETALERT*
+10. *BOOTSTRAP*
 
 ##➡️ Rutas de Acceso
 
-🛜 *Repositorio:* https://github.com/Chewbi97/Validaci-n-Bootstrap
-🛜 *Sitio WEB:* https://chewbi97.github.io/Validaci-n-Bootstrap/
+- *Repositorio:* https://github.com/Chewbi97/Validaci-n-Bootstrap
+- *Sitio WEB:* https://chewbi97.github.io/Validaci-n-Bootstrap/
